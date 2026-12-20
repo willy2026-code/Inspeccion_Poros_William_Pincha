@@ -1,0 +1,5 @@
+muestra,método,T,inicial,apertura,cierre,borde,interiores,pequeños,final
+A,Otsu,127.0,125,124,122,6,116,68,48
+A,Adaptativo,local,122,119,119,6,113,65,48
+B,Otsu,131.0,200,164,162,14,148,100,48
+B,Adaptativo,local,121,121,121,6,115,67,48
